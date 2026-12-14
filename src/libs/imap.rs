@@ -98,6 +98,9 @@ pub enum ImapError {
     #[display("{}", t!("error.imap.add_certs"))]
     #[cfg(feature = "rustls")]
     AddCerts,
+    #[display("{}", t!("error.imap.tls_config"))]
+    #[cfg(feature = "rustls")]
+    TlsConfig,
     #[cfg(feature = "rustls")]
     #[display("{}", t!("error.imap.rustls_invalid_server", server = server : {:?}))]
     RustlsInvalidServer { server: String },
@@ -639,9 +642,13 @@ async fn wrap_tls(tcp: TcpStream, server: &str) -> Result<ImapStream, ImapError>
     for cert in cert_result.certs {
         roots.add(cert).or_raise(|| ImapError::AddCerts)?;
     }
-    let config = rustls::ClientConfig::builder()
-        .with_root_certificates(roots)
-        .with_no_client_auth();
+    let config = rustls::ClientConfig::builder_with_provider(Arc::new(
+        rustls::crypto::aws_lc_rs::default_provider(),
+    ))
+    .with_safe_default_protocol_versions()
+    .or_raise(|| ImapError::TlsConfig)?
+    .with_root_certificates(roots)
+    .with_no_client_auth();
     let connector = tokio_rustls::TlsConnector::from(Arc::new(config));
     let dns = rustls::pki_types::ServerName::try_from(server.to_owned()).or_raise(|| {
         ImapError::RustlsInvalidServer {
