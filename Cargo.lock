@@ -1429,7 +1429,7 @@ dependencies = [
 
 [[package]]
 name = "imap-tools"
-version = "1.13.2"
+version = "1.13.3"
 dependencies = [
  "async-imap",
  "better-cursive-table",

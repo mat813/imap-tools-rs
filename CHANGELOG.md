@@ -5,6 +5,220 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v1.13.3 (2026-12-16)
+
+### Chore
+
+ - <csr-id-5e7490d7d1ea625d4541db2faeecbed5b6a96a75/> update dependency cargo-nextest to v0.9.154
+   | datasource | package       | from    | to      |
+   | ---------- | ------------- | ------- | ------- |
+   | crate      | cargo-nextest | 0.9.152 | 0.9.154 |
+ - <csr-id-6b97fef3078a77cd49e8e58e6fbffe2edd54c159/> lock file maintenance
+ - <csr-id-1b1269d8ab1c3ff89d18bdeb2ca3c7db5e881443/> update dependency cargo-binstall to v1.30.0
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.29.0 | 1.30.0 |
+ - <csr-id-4d8cbb4ef27ea7ae36c76ab4ea548a3c87a196a4/> update dependency cargo-hack to v0.6.48
+   | datasource | package    | from   | to     |
+   | ---------- | ---------- | ------ | ------ |
+   | crate      | cargo-hack | 0.6.47 | 0.6.48 |
+ - <csr-id-f14844a0829f23e00b87492ba4dc7ebd44c4eb4c/> lock file maintenance
+ - <csr-id-eba9efbb20b214400bfa801dc08808a8e3688bed/> update dependency zipsign to v0.3.0
+   | datasource | package | from  | to    |
+   | ---------- | ------- | ----- | ----- |
+   | crate      | zipsign | 0.2.2 | 0.3.0 |
+ - <csr-id-3fbf0609f37301354554c175e2df68090a509cd6/> update dependency cargo-sort-derives to v0.16.0
+   | datasource | package            | from   | to     |
+   | ---------- | ------------------ | ------ | ------ |
+   | crate      | cargo-sort-derives | 0.15.0 | 0.16.0 |
+ - <csr-id-8562920455a127804a69862a0188471162108c27/> update dependency cargo-hack to v0.6.47
+   | datasource | package    | from   | to     |
+   | ---------- | ---------- | ------ | ------ |
+   | crate      | cargo-hack | 0.6.46 | 0.6.47 |
+ - <csr-id-9fa44ebf4a1a88d9e5a4b0c64dca9c65a4e4c3d1/> update docker.io/library/rust docker tag to v1.100.1
+   | datasource | package                | from    | to      |
+   | ---------- | ---------------------- | ------- | ------- |
+   | docker     | docker.io/library/rust | 1.100.0 | 1.100.1 |
+ - <csr-id-c6418acd3499d66b7830f485742ec43555423389/> lock file maintenance
+ - <csr-id-13b5accc10c27e75d3886975e50115fe40efa7cd/> update rust crate rstest to v0.29.1
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | rstest  | 0.29.0 | 0.29.1 |
+ - <csr-id-69b78c81c1145acaab05b1d98aef37acdcd9064b/> update dependency cargo-binstall to v1.29.0
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.28.0 | 1.29.0 |
+ - <csr-id-4f6e8fec85eb732d1259fb495c3fb173eb262c84/> update dependency rust-lang/rust to v1.100.1
+   | datasource      | package        | from    | to      |
+   | --------------- | -------------- | ------- | ------- |
+   | github-releases | rust-lang/rust | 1.100.0 | 1.100.1 |
+ - <csr-id-b5c0055b678746d722ec127600a2e12d604b362f/> update rust crate rstest to v0.29.0
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | rstest  | 0.28.0 | 0.29.0 |
+ - <csr-id-fd4ad2451c4992548d8d18c27413306fb68f5288/> lock file maintenance
+ - <csr-id-4452426da5230b246a67cf8dcd4c969aab62086b/> update dependency cargo-binstall to v1.28.0
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.27.0 | 1.28.0 |
+ - <csr-id-fc81f95340115400f0fb1e00a1daff30324c1ef9/> update dependency cargo-sort to v2.1.5
+   | datasource | package    | from  | to    |
+   | ---------- | ---------- | ----- | ----- |
+   | crate      | cargo-sort | 2.1.4 | 2.1.5 |
+ - <csr-id-b68a4af5f41d72bb2b65e692e398cde0bb52c060/> lock file maintenance
+ - <csr-id-2dcd82e33814a3293429243d105e9bb64a3f9c57/> update dependency cargo-binstall to v1.27.0
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.26.2 | 1.27.0 |
+ - <csr-id-7671b2780c6c6df7b68d2cb08a03587a17f711cb/> update dependency cargo-nextest to v0.9.152
+   | datasource | package       | from    | to      |
+   | ---------- | ------------- | ------- | ------- |
+   | crate      | cargo-nextest | 0.9.151 | 0.9.152 |
+ - <csr-id-cf50c76943d4925da56c531c24dd079e06d95f7d/> update docker.io/library/rust docker tag to v1.100.0
+   | datasource | package                | from   | to      |
+   | ---------- | ---------------------- | ------ | ------- |
+   | docker     | docker.io/library/rust | 1.99.1 | 1.100.0 |
+ - <csr-id-09b63d8a801beb7c538eb12331bb0199ac320a58/> update dependency rust-lang/rust to v1.100.0
+   | datasource      | package        | from   | to      |
+   | --------------- | -------------- | ------ | ------- |
+   | github-releases | rust-lang/rust | 1.99.1 | 1.100.0 |
+ - <csr-id-04288aff70a7657aebdfc6755cf2de87ad729624/> update dependency cargo-sort-derives to v0.15.0
+   | datasource | package            | from   | to     |
+   | ---------- | ------------------ | ------ | ------ |
+   | crate      | cargo-sort-derives | 0.14.1 | 0.15.0 |
+ - <csr-id-dde4feb86f07fd0714622f09f7e49c9bceca6fec/> lock file maintenance
+ - <csr-id-e253c962da8ce5a9accd2a74aec7b04b3152ba7d/> lock file maintenance
+ - <csr-id-d7ee6e2d24a3b37f4812c9a8587e1d245fc2fd45/> update dependency cargo-nextest to v0.9.151
+   | datasource | package       | from    | to      |
+   | ---------- | ------------- | ------- | ------- |
+   | crate      | cargo-nextest | 0.9.150 | 0.9.151 |
+ - <csr-id-c8a0de01ff9858f97be33a449650d01575e8945e/> lock file maintenance
+ - <csr-id-25de1129ca890bdeb403091f6c6d8b1bf3ebb611/> update dependency cargo-hack to v0.6.46
+   | datasource | package    | from   | to     |
+   | ---------- | ---------- | ------ | ------ |
+   | crate      | cargo-hack | 0.6.45 | 0.6.46 |
+ - <csr-id-c91dba22add47546bca5cd3ee8f0993d0cfa13f6/> update dependency cargo-binstall to v1.26.2
+   | datasource | package        | from   | to     |
+   | ---------- | -------------- | ------ | ------ |
+   | crate      | cargo-binstall | 1.26.1 | 1.26.2 |
+
+### Bug Fixes
+
+ - <csr-id-1180d2f7358d6b6c9d7257e241f42ab85aa8db94/> update rust crate tracing-subscriber to v0.3.24
+   | datasource | package            | from   | to     |
+   | ---------- | ------------------ | ------ | ------ |
+   | crate      | tracing-subscriber | 0.3.23 | 0.3.24 |
+ - <csr-id-d3d08d13a74fdb5f9646d832b3c1614a1911ea99/> update rust crate tracing to v0.1.45
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | tracing | 0.1.44 | 0.1.45 |
+ - <csr-id-0000544075a34f796341bae88f17ca066f6bfaf3/> use explicit rustls crypto provider (builder() deprecated in 0.23.49)
+ - <csr-id-745dd162287cd7f95ad6fc03a99799a13c2db257/> update rust crate exn to v0.4.0
+   | datasource | package | from  | to    |
+   | ---------- | ------- | ----- | ----- |
+   | crate      | exn     | 0.3.1 | 0.4.0 |
+ - <csr-id-19c9e6d85bb570bd3b82ef98aa8a8d379f798d51/> update rust crate tokio to v1.54.2
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | tokio   | 1.54.1 | 1.54.2 |
+ - <csr-id-e4d12ff3bc291422d4ed6f780d3555e8a89b1c1f/> update rust crate chrono to v0.4.46
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | chrono  | 0.4.45 | 0.4.46 |
+ - <csr-id-69d8eaefeab9dd3dbbd8f06e0c89c35f2733d872/> update rust crate serde to v1.0.230
+   | datasource | package | from    | to      |
+   | ---------- | ------- | ------- | ------- |
+   | crate      | serde   | 1.0.229 | 1.0.230 |
+ - <csr-id-fe25331624dd3a3382690bcc3dd738c142998587/> update rust crate serde_json to v1.0.157
+   | datasource | package    | from    | to      |
+   | ---------- | ---------- | ------- | ------- |
+   | crate      | serde_json | 1.0.155 | 1.0.157 |
+ - <csr-id-5df9c92a581e208fd95ea7a6fae96e6b01ce5db4/> update rust crate serde_json to v1.0.155
+   | datasource | package    | from    | to      |
+   | ---------- | ---------- | ------- | ------- |
+   | crate      | serde_json | 1.0.154 | 1.0.155 |
+ - <csr-id-6c16ad80f56324268a5a088b45ac930eaefaf0d2/> update rust crate clap to v4.6.10
+   | datasource | package | from  | to     |
+   | ---------- | ------- | ----- | ------ |
+   | crate      | clap    | 4.6.9 | 4.6.10 |
+ - <csr-id-113e46af139cf43971474f77100ece1c6b90c386/> update rust crate clap to v4.6.9
+   | datasource | package | from  | to    |
+   | ---------- | ------- | ----- | ----- |
+   | crate      | clap    | 4.6.8 | 4.6.9 |
+ - <csr-id-78150bdc61bd48faa1cb169cdd97aa2c114f5334/> update rust crate regex to v1.13.2
+   | datasource | package | from   | to     |
+   | ---------- | ------- | ------ | ------ |
+   | crate      | regex   | 1.13.1 | 1.13.2 |
+ - <csr-id-f8a8a733807225467900cf07cd150b8605eec012/> update rust crate clap to v4.6.8
+   | datasource | package | from  | to    |
+   | ---------- | ------- | ----- | ----- |
+   | crate      | clap    | 4.6.7 | 4.6.8 |
+
+### Style
+
+ - <csr-id-000050506f4e4f363a045adabc658ff729fdc2e5/> clippy
+
+### Commit Statistics
+
+<csr-read-only-do-not-edit/>
+
+ - 43 commits contributed to the release over the course of 44 calendar days.
+ - 45 days passed between releases.
+ - 43 commits were understood as [conventional](https://www.conventionalcommits.org).
+ - 0 issues like '(#ID)' were seen in commit messages
+
+### Commit Details
+
+<csr-read-only-do-not-edit/>
+
+<details><summary>view details</summary>
+
+ * **Uncategorized**
+    - Update rust crate tracing-subscriber to v0.3.24 (1180d2f)
+    - Update dependency cargo-nextest to v0.9.154 (5e7490d)
+    - Update rust crate tracing to v0.1.45 (d3d08d1)
+    - Use explicit rustls crypto provider (builder() deprecated in 0.23.49) (0000544)
+    - Lock file maintenance (6b97fef)
+    - Update rust crate exn to v0.4.0 (745dd16)
+    - Update dependency cargo-binstall to v1.30.0 (1b1269d)
+    - Update rust crate tokio to v1.54.2 (19c9e6d)
+    - Update rust crate chrono to v0.4.46 (e4d12ff)
+    - Update dependency cargo-hack to v0.6.48 (4d8cbb4)
+    - Update rust crate serde to v1.0.230 (69d8eae)
+    - Update rust crate serde_json to v1.0.157 (fe25331)
+    - Lock file maintenance (f14844a)
+    - Update rust crate serde_json to v1.0.155 (5df9c92)
+    - Update dependency zipsign to v0.3.0 (eba9efb)
+    - Update dependency cargo-sort-derives to v0.16.0 (3fbf060)
+    - Update dependency cargo-hack to v0.6.47 (8562920)
+    - Update docker.io/library/rust docker tag to v1.100.1 (9fa44eb)
+    - Lock file maintenance (c6418ac)
+    - Update rust crate rstest to v0.29.1 (13b5acc)
+    - Update dependency cargo-binstall to v1.29.0 (69b78c8)
+    - Update dependency rust-lang/rust to v1.100.1 (4f6e8fe)
+    - Update rust crate rstest to v0.29.0 (b5c0055)
+    - Update rust crate clap to v4.6.10 (6c16ad8)
+    - Lock file maintenance (fd4ad24)
+    - Update dependency cargo-binstall to v1.28.0 (4452426)
+    - Update rust crate clap to v4.6.9 (113e46a)
+    - Update dependency cargo-sort to v2.1.5 (fc81f95)
+    - Update rust crate regex to v1.13.2 (78150bd)
+    - Update rust crate clap to v4.6.8 (f8a8a73)
+    - Lock file maintenance (b68a4af)
+    - Update dependency cargo-binstall to v1.27.0 (2dcd82e)
+    - Update dependency cargo-nextest to v0.9.152 (7671b27)
+    - Update docker.io/library/rust docker tag to v1.100.0 (cf50c76)
+    - Update dependency rust-lang/rust to v1.100.0 (09b63d8)
+    - Update dependency cargo-sort-derives to v0.15.0 (04288af)
+    - Lock file maintenance (dde4feb)
+    - Lock file maintenance (e253c96)
+    - Update dependency cargo-nextest to v0.9.151 (d7ee6e2)
+    - Lock file maintenance (c8a0de0)
+    - Update dependency cargo-hack to v0.6.46 (25de112)
+    - Update dependency cargo-binstall to v1.26.2 (c91dba2)
+    - Clippy (0000505)
+</details>
+
 ## v1.13.2 (2026-10-31)
 
 ### Chore
@@ -18,6 +232,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
    | datasource | package        | from   | to     |
    | ---------- | -------------- | ------ | ------ |
    | crate      | cargo-binstall | 1.26.0 | 1.26.1 |
+ - <csr-id-280e5dac214219f29f76ad33f500558c6cb21f28/> Bump imap-tools v1.13.2
 
 ### Documentation
 
@@ -85,9 +300,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <csr-read-only-do-not-edit/>
 
- - 13 commits contributed to the release.
+ - 14 commits contributed to the release.
  - 10 days passed between releases.
- - 13 commits were understood as [conventional](https://www.conventionalcommits.org).
+ - 14 commits were understood as [conventional](https://www.conventionalcommits.org).
  - 0 issues like '(#ID)' were seen in commit messages
 
 ### Commit Details
@@ -97,6 +312,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <details><summary>view details</summary>
 
  * **Uncategorized**
+    - Bump imap-tools v1.13.2 (280e5da)
     - Keep the password in a SecretString (0000503)
     - State that the configuration file is trusted (0000502)
     - Stop when UIDVALIDITY changes between EXAMINE and SELECT (0000501)
